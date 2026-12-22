@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مسیر پاکی | ترک خودارضایی</title>
+<meta name="claude:search" content="ردیاب روزانه ترک خودارضایی با تقویم شمسی، شمارنده روزهای پاک و رکورد، ثبت محرک‌ها و دکمه کمک لحظه وسوسه. ظاهر شیشه‌ای متحرک.">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;500;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;
+--bg:#e8eefb;--ink:#17213a;--mute:#56627f;--glass:rgba(255,255,255,.52);--edge:rgba(255,255,255,.85);--ok:#12805c;--bad:#c2415b;--acc:#3b5bdb;--b1:#8ec5ff;--b2:#b9a5ff;--b3:#8ff0d0}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0d1326;--ink:#eef2ff;--mute:#a9b3d1;--glass:rgba(40,52,90,.45);--edge:rgba(255,255,255,.14);--ok:#3fd3a0;--bad:#ff7d95;--acc:#8ea2ff;--b1:#1d4f91;--b2:#4b368f;--b3:#10685a}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:300 16px/1.8 Vazirmatn,Tahoma,sans-serif;min-height:100vh}
+.blob{position:fixed;width:42vw;height:42vw;border-radius:50%;filter:blur(70px);z-index:-1;animation:f 16s ease-in-out infinite alternate}
+.blob:nth-child(1){background:var(--b1);top:-10vw;right:-5vw}.blob:nth-child(2){background:var(--b2);bottom:-12vw;left:0;animation-delay:-6s}.blob:nth-child(3){background:var(--b3);top:35%;left:40%;animation-delay:-11s}
+@keyframes f{to{transform:translate(-8vw,8vh) scale(1.25)}}
+main{max-width:640px;margin:auto;padding:20px 12px;display:grid;gap:18px;grid-template-columns:minmax(0,1fr);align-items:start}
+@media(min-width:760px){main{max-width:1100px;grid-template-columns:repeat(2,minmax(0,1fr));padding:28px 20px}}
+@media(min-width:1200px){main{max-width:1600px;gap:24px;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1.2fr);grid-template-rows:auto auto 1fr}
+main>section:nth-of-type(1){grid-area:2/1}main>section:nth-of-type(2){grid-area:2/2/span 2}main>section:nth-of-type(3){grid-area:2/3/span 2}main>section:nth-of-type(4){grid-area:3/1}}
+@media(min-width:1800px){main{zoom:1.15}}
+@media(max-width:420px){.card{padding:16px;border-radius:22px}.cal{gap:4px}h1{font-size:1.5rem}.big{font-size:4rem}}
+header{grid-column:1/-1}h1{font-weight:800;font-size:2rem}h2{font-size:1.1rem;font-weight:800;margin-bottom:10px}
+.card{background:var(--glass);border:1px solid var(--edge);border-radius:28px;padding:22px;backdrop-filter:blur(24px) saturate(1.7);-webkit-backdrop-filter:blur(24px) saturate(1.7);box-shadow:0 12px 40px rgba(20,30,80,.12),inset 0 1px 0 var(--edge)}
+.big{font-size:5rem;font-weight:800;line-height:1.1;color:var(--acc);text-align:center}.c{text-align:center}.m{color:var(--mute);font-size:.9rem}
+button,input,textarea,select{font:500 1rem Vazirmatn,Tahoma,sans-serif;color:var(--ink);border:1px solid var(--edge);background:var(--glass);border-radius:16px;padding:10px 14px}
+button{cursor:pointer;transition:transform .25s cubic-bezier(.3,1.8,.5,1)}button:hover{transform:scale(1.04)}button:active{transform:scale(.94)}:focus-visible{outline:2px solid var(--acc)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.row>*{flex:1}
+.ok{background:var(--ok);color:var(--bg)}.bad{background:var(--bad);color:var(--bg)}
+input,textarea{width:100%;margin-top:10px}input:disabled,textarea:disabled{opacity:.4;cursor:not-allowed}[hidden]{display:none!important}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center}.cal button{padding:6px 0;border-radius:12px}.cal .today{border:2px solid var(--acc)}.cal button:disabled{opacity:.35;cursor:default;transform:none}
+dialog{margin:auto;width:min(92vw,420px);color:var(--ink);text-align:center}dialog::backdrop{background:rgba(5,10,30,.5);backdrop-filter:blur(8px)}
+.breath{width:130px;height:130px;border-radius:50%;margin:30px auto;background:radial-gradient(var(--b3),var(--acc));animation:br 10s ease-in-out infinite}
+@keyframes br{0%,100%{transform:scale(.65)}40%{transform:scale(1.15)}}
+ul{list-style:none;padding:0}li{padding:6px 0;border-bottom:1px solid var(--edge)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="blob"></div><div class="blob"></div><div class="blob"></div>
+<main>
+<header><h1>مسیر پاکی: ترک خودارضایی</h1><p class="m" id="date"></p></header>
+<section class="card c"><div class="big" id="streak">۰</div><p>روز پاک پشت سر هم</p><p class="m" id="stats"></p>
+<div class="row"><button style="background:var(--acc);color:var(--bg)" id="sos">الان وسوسه شدم</button></div></section>
+<section class="card"><h2 id="formTitle">ثبت امروز</h2>
+<div class="row"><button id="good">پاک بودم</button><button id="slip">لغزش داشتم</button></div>
+<input id="trig" list="tl" placeholder="علت یا محرک (مثلاً تنهایی، بی‌خوابی، استرس)">
+<datalist id="tl"><option value="تنهایی"><option value="استرس"><option value="بی‌حوصلگی"><option value="شب بیداری"><option value="شبکه‌های اجتماعی"></datalist>
+<textarea id="note" rows="2" placeholder="یادداشت (اختیاری)"></textarea>
+<div class="row"><button id="save">ذخیره</button><button id="cancel" hidden>انصراف</button></div><p class="m" id="msg" aria-live="polite"></p></section>
+<section class="card"><div class="row" style="margin:0 0 10px;align-items:center"><button id="prev">ماه قبل</button><h2 class="c" id="month" style="margin:0"></h2><button id="next">ماه بعد</button></div>
+<div class="cal" id="cal"></div><div id="detail" hidden><p id="info" style="margin-top:12px;white-space:pre-line;overflow-wrap:anywhere"></p><div class="row"><button id="edit">ویرایش</button></div></div><p class="m">سبز: پاک، قرمز: لغزش. برای ثبت یا ویرایش روزهای قبل روی آن بزن؛ روزهای ثبت‌شده دکمه ویرایش دارند.</p></section>
+<section class="card"><h2>محرک‌های پرتکرار</h2><ul id="top"></ul><p class="m">اطلاعات فقط در همین مرورگر ذخیره می‌شود و با پاک کردن داده‌های مرورگر از بین می‌رود.</p></section>
+</main>
+<dialog class="card" id="dlg"><h2>این موج می‌گذرد</h2><div class="breath"></div><p>با بزرگ شدن دایره نفس بکش و با کوچک شدنش آرام بیرون بده.</p><p id="tip" style="margin-top:12px;font-weight:800"></p><div class="row"><button id="more">پیشنهاد دیگر</button><button id="close">بهترم</button></div></dialog>
+<script>
+const $=id=>document.getElementById(id),fa=n=>n.toLocaleString('fa-IR'),KEY='paki-v1';
+let data={};try{data=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const key=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const day=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n,12);
+const fmt=(d,o)=>new Intl.DateTimeFormat('fa-IR-u-ca-persian',o).format(d);
+const jd=d=>+new Intl.DateTimeFormat('en-US-u-ca-persian',{day:'numeric'}).format(d);
+let now=day(new Date(),0),sel=key(now),view=day(now,1-jd(now)),status=null;
+let editing=false,shown=null;
+const date=k=>{const [y,m,d]=k.split('-');return new Date(y,m-1,d,12)},label=k=>fmt(date(k),{day:'numeric',month:'long'});
+function load(k,edit){sel=k;editing=!!edit;const e=editing&&data[k]||{};status=e.s||null;$('trig').value=e.t||'';$('note').value=e.n||'';$('formTitle').textContent=(editing?'ویرایش ':'ثبت ')+(k===key(now)?'امروز':label(k));$('cancel').hidden=!editing&&k===key(now);$('msg').textContent='';mark()}
+function mark(){$('good').className=status==='g'?'ok':'';$('slip').className=status==='b'?'bad':'';$('trig').disabled=$('note').disabled=status==='g'}
+function detail(){const e=data[shown];$('detail').hidden=!e;if(e)$('info').textContent=label(shown)+': '+(e.s==='g'?'پاک':'لغزش')+(e.t?'\nعلت: '+e.t:'')+(e.n?'\nیادداشت: '+e.n:'')}
+function render(){
+$('date').textContent=fmt(now,{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+let s=0,d=data[key(now)]?now:day(now,-1);while(data[key(d)]?.s==='g'){s++;d=day(d,-1)}
+let best=0,run=0,last=null,total=0;Object.keys(data).sort().forEach(k=>{const [y,m,dd]=k.split('-'),x=new Date(y,m-1,dd,12);if(data[k].s==='g'){total++;run=last&&key(day(last,1))===k?run+1:1;last=x;best=Math.max(best,run)}else{run=0;last=null}});
+$('streak').textContent=fa(s);$('stats').textContent='رکورد: '+fa(best)+' روز، مجموع روزهای پاک: '+fa(total);
+$('month').textContent=fmt(view,{month:'long',year:'numeric'});
+const c=$('cal');c.innerHTML=['ش','ی','د','س','چ','پ','ج'].map(x=>'<b>'+x+'</b>').join('')+'<span></span>'.repeat((view.getDay()+1)%7);
+let x=view;do{const k=key(x),b=document.createElement('button');b.textContent=fa(jd(x));b.className=(data[k]?.s==='g'?'ok':data[k]?.s==='b'?'bad':'')+(k===key(now)?' today':'');b.disabled=x>now;b.onclick=()=>{if(data[k]){shown=k;detail()}else{shown=null;detail();load(k)}};c.append(b);x=day(x,1)}while(jd(x)!==1);
+const t={};Object.values(data).forEach(e=>{if(e.s==='b'&&e.t)e.t.split(' / ').forEach(v=>t[v]=(t[v]||0)+1)});detail();
+const u=$('top');u.innerHTML='';const list=Object.entries(t).sort((a,b)=>b[1]-a[1]).slice(0,5);
+(list.length?list.map(([k,v])=>k+': '+fa(v)+' بار'):['وقتی لغزشی را با علتش ثبت کنی، الگوها اینجا دیده می‌شوند.']).forEach(v=>{const l=document.createElement('li');l.textContent=v;u.append(l)})}
+$('slip').onclick=()=>{status='b';mark()};
+$('save').onclick=()=>{const say=m=>$('msg').textContent=m,old=data[sel];
+if(!status)return say('اول «پاک بودم» یا «لغزش داشتم» را انتخاب کن.');
+if(!editing&&old?.s==='b'&&status==='g')return say('برای این روز لغزش ثبت شده. اگر اشتباه بوده، از تقویم ویرایشش کن.');
+const g=status==='g';let t=g?'':$('trig').value.trim(),n=g?'':$('note').value.trim();
+if(!editing&&old?.s==='b'){t=[old.t,t].filter(Boolean).join(' / ');n=[old.n,n].filter(Boolean).join('\n')}
+data[sel]={s:status,t,n};
+try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){if(old)data[sel]=old;else delete data[sel];return say('مرورگر اجازه ذخیره نداد؛ نوشته‌ات هنوز اینجاست.')}
+load(key(now));render();say(g?'ذخیره شد. آفرین!':'ذخیره شد. یک لغزش تلاش‌های قبلی‌ات را پاک نمی‌کند.')};
+$('good').onclick=()=>{status='g';mark()};
+$('edit').onclick=()=>{load(shown,true);$('formTitle').scrollIntoView({behavior:'smooth',block:'center'})};
+$('cancel').onclick=()=>load(key(now));
+$('prev').onclick=()=>{const p=day(view,-1);view=day(p,1-jd(p));render()};
+$('next').onclick=()=>{let n=day(view,32);view=day(n,1-jd(n));render()};
+const tips=['همین الان از جایت بلند شو و به جایی برو که آدم‌های دیگر هستند.','گوشی و لپ‌تاپ را کنار بگذار و ده دقیقه پیاده‌روی کن.','به یک دوست یا عضو خانواده زنگ بزن و گپ بزن.','یک لیوان آب بخور و میزت را مرتب کن.','ده دقیقه تایمر بگذار و یک کار کوچک را شروع کن.'];
+let i=0;const tip=()=>$('tip').textContent=tips[i++%tips.length];
+$('sos').onclick=()=>{tip();$('dlg').showModal()};$('more').onclick=tip;$('close').onclick=()=>$('dlg').close();
+load(sel);render();
+function sync(){const t=day(new Date(),0);if(key(t)===key(now))return;const wasToday=sel===key(now);now=t;if(wasToday&&!editing){view=day(now,1-jd(now));sel=key(now);$('formTitle').textContent='ثبت امروز'}render()}
+setInterval(sync,30000);document.addEventListener('visibilitychange',sync);
+addEventListener('storage',e=>{if(e.key!==KEY)return;try{data=JSON.parse(e.newValue)||{}}catch(x){return}render()});
+</script>
+</body>
+</html>
